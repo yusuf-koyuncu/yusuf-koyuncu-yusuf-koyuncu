@@ -8,9 +8,9 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yusufkoyuncueng/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:yusufkync0@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Location-Bandırma%2C%20Türkiye-203a43?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location">
-  <img src="https://img.shields.io/badge/Open%20to-Volunteer%20Internship-0891b2?style=for-the-badge" alt="Open to internship">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=yusufkync0@gmail.com&su=Merhaba"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.google.com/maps/search/?api=1&query=Band%C4%B1rma%2C%20T%C3%BCrkiye"><img src="https://img.shields.io/badge/Location-Bandırma%2C%20Türkiye-203a43?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"></a>
+  <a href="https://www.linkedin.com/in/yusufkoyuncueng/"><img src="https://img.shields.io/badge/Open%20to-Volunteer%20Internship-0891b2?style=for-the-badge" alt="Open to internship"></a>
 </p>
 
 ---
